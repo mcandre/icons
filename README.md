@@ -19,3 +19,7 @@
 # Vector Hollow
 
 ![crux-hollow.svg](crux-hollow.svg)
+
+# RESOURCES
+
+* [svgo](https://svgo.dev/) - SVG optimizer
